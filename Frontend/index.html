@@ -1,0 +1,62 @@
+<body>
+
+    <div class="container">
+
+        <h1>AI Resume Analyzer</h1>
+
+        <div class="upload-section">
+            <input type="file" id="pdfInput" accept="application/pdf">
+            <button type="button" id="uploadBtn">
+                Analyze Resume
+            </button>
+            <button type="button" id="downloadReportBtn">
+                Download Analysis Report
+            </button>
+        </div>
+
+        <p id="fileName"></p>
+
+        <div class="card">
+            <h2>ATS Score</h2>
+            <div id="atsScore" class="score-circle">
+                0/100
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Skills Found</h2>
+            <ul id="skillsList"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Missing Keywords</h2>
+            <ul id="missingKeywords"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Strengths</h2>
+            <ul id="strengths"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Weaknesses</h2>
+            <ul id="weaknesses"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Suggestions</h2>
+            <ul id="suggestions"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Extracted Resume Text</h2>
+            <pre id="resumeText"></pre>
+        </div>
+
+    </div>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="index.js"></script>
+
+</body>
